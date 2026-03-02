@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDDaus Todo List</title>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>Projects</h2>
+            <div id="project-list"></div>
+            
+            <div class="add-project-box">
+                <input type="text" id="new-project-name" placeholder="New project name...">
+                <button id="add-project-btn">Add Project</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Todo List</h1>
+                <form id="todo-form">
+                    <input type="text" id="todo-title" placeholder="Title" required>
+                    <textarea id="todo-desc" placeholder="Description"></textarea>
+                    <textarea id="todo-notes" placeholder="Extra Notes..."></textarea>
+                    <div class="form-row">
+                        <input type="date" id="todo-date">
+                        <select id="todo-priority">
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                        <button type="submit">Add Todo</button>
+                    </div>
+                </form>
+            </header>
+
+            <div id="todo-list-container"></div>
+        </main>
+    </div>
+</body>
+</html>
